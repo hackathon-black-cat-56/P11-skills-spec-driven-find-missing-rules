@@ -83,3 +83,13 @@ be prorated; they SHALL start fresh on the rider's effective date.
 - **GIVEN** a vision rider effective 2025-11-01 (late in the calendar year)
 - **WHEN** eligible members use vision services
 - **THEN** the full annual allowance and frequency limits apply, not a prorated amount
+
+### Requirement: Administrator readiness
+Before go-live, administrators MUST successfully complete a test run of the vision
+rider configuration workflow, demonstrating they can build a configuration, route
+it for review, and monitor the approval process.
+
+#### Scenario: Administrator completes test configuration workflow
+- **GIVEN** an administrator assigned to the vision rider go-live
+- **WHEN** the administrator builds a test configuration, submits it for review by a second analyst, and the second analyst approves it
+- **THEN** the administrator has demonstrated readiness and may proceed to production configuration
