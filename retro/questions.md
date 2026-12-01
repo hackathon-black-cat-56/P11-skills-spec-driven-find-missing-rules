@@ -10,4 +10,4 @@ Copilot for more.
 4. How will the configurations be tested?
 5. What are clauses for cancelling a configuration?
 6. Who has final authority to approve a vision rider request—Product Configuration, account management leadership, or a steering committee?
-7. If Fabrikam Vision Services rejects an eligibility files due to format or data issues, who decides whether to retry, escalate, or cancel the group's go-live?
+7. If Fabrikam Vision Services rejects an eligibility file due to format or data issues, who decides whether to retry, escalate, or cancel the group's go-live?
